@@ -30,7 +30,7 @@ Pemrosesan dilakukan pada masing-masing *channel* warna (Merah, Hijau, Biru) sec
 
 | Citra Input (Rusak) | Citra Hasil Restorasi |
 |:---:|:---:|
-| ![Noisy](input/lena_noisy.png) | ![Restored](output/lena_restored_final_v2.png) |
+| ![Noisy](input/lena_noisy.png) | ![Restored](output/lena_restored.png) |
 
 ## Analisis
 - **Keberhasilan:** Pipeline yang diusulkan mampu mengatasi komplikasi dari empat jenis degradasi sekaligus. *Salt-and-pepper noise* terhapus dengan baik tanpa menghilangkan struktur wajah objek, dan rentang kontras berhasil dipulihkan sehingga warna citra tampak natural.
